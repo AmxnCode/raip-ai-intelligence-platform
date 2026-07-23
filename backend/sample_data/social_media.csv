@@ -1,0 +1,21 @@
+platform,post_type,content_summary,likes,comments,shares,sentiment,date,brand
+Instagram,Reel,"Skincare routine featuring Re'equil products - morning and night routine",4500,230,890,positive,2026-01-15,Re'equil
+Instagram,Post,"Flat lay of minimalist skincare products including Re'equil sunscreen",2300,150,340,positive,2026-02-10,Re'equil
+Instagram,Reel,"Comparing Re'equil vs Minimalist niacinamide serum - which is better",8900,560,2300,neutral,2026-03-05,Re'equil
+Reddit,Post,"r/IndianSkincare - Re'equil sunscreen is overrated. Here's why.",120,340,45,negative,2026-02-20,Re'equil
+Reddit,Post,"r/IndianSkincare - Best budget niacinamide serums under 500 - Re'equil makes the list",450,89,67,positive,2026-01-28,Re'equil
+YouTube,Video,"Dermatologist reacts to Re'equil product claims - are they true?",12000,890,2300,neutral,2026-02-05,Re'equil
+YouTube,Short,"Re'equil sunscreen review after 30 days of daily use",3400,120,560,positive,2026-03-01,Re'equil
+Instagram,Reel,"Mamaearth vs Re'equil face wash - honest comparison",6700,340,1200,neutral,2026-01-20,Mamaearth
+Instagram,Post,"Minimalist 10% niacinamide serum before and after results",5600,230,890,positive,2026-02-15,Minimalist
+Reddit,Post,"r/IndianSkincareAddicts - Is Re'equil actually worth the hype?",230,567,89,neutral,2026-03-10,Re'equil
+YouTube,Video,"Top 5 Indian skincare brands ranked by dermatologist",23000,1200,4500,neutral,2026-02-28,Multi-brand
+Instagram,Reel,"Sunscreen reapplication tips with Re'equil SPF 50",3400,180,670,positive,2026-01-25,Re'equil
+Twitter,Post,"Just discovered Re'equil HA+ serum and my skin is obsessed",890,120,234,positive,2026-03-08,Re'equil
+Twitter,Post,"Re'equil prices have increased again. Not worth it anymore.",450,230,67,negative,2026-02-12,Re'equil
+Instagram,Reel,"Indian drugstore skincare haul - Re'equil Minimalist Dot & Key",7800,450,1500,positive,2026-01-30,Multi-brand
+Reddit,Post,"r/IndianSkincare - Affordable dupes for international skincare brands",340,78,56,neutral,2026-02-08,Multi-brand
+YouTube,Video,"Clean beauty brands in India - is Re'equil truly clean?",5600,340,890,neutral,2026-03-02,Re'equil
+Instagram,Post,"Ceramide moisturiser comparison - Re'equil vs Cetaphil vs Dot & Key",4200,210,560,neutral,2026-01-18,Multi-brand
+Twitter,Thread,"Indian skincare brands that are actually worth your money in 2026",1200,340,560,positive,2026-02-22,Multi-brand
+YouTube,Short,"Why Minimalist is winning the Indian skincare market",8900,450,1200,neutral,2026-03-06,Minimalist

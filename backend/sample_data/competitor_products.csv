@@ -1,0 +1,28 @@
+brand,product_name,category,price_inr,ingredients,claims,rating,reviews_count,availability
+Re'equil,Oil-Free Moisturiser,Moisturiser,349,"Aqua, Glycerin, Niacinamide, Dimethicone, Phenoxyethanol","Oil-free, Non-comedogenic, Lightweight",4.3,2456,Amazon Flipkart Nykaa
+Re'equil,HA+ Serum,Skincare,599,"Hyaluronic Acid, Vitamin E, Aloe Vera, Glycerin","Deep hydration, Plumping, Anti-aging",4.5,1893,Amazon Nykaa
+Re'equil,Ultra Matte Dry Touch Sunscreen SPF 50,Sunscreen,699,"Zinc Oxide, Dimethicone, Niacinamide","SPF 50 PA+++, Matte finish, Water resistant",4.4,3201,Amazon Flipkart Nykaa
+Re'equil,Glycolic Acid Toner,Exfoliant,449,"Glycolic Acid, Aloe Vera, Witch Hazel","Pore refining, Brightening, Gentle exfoliation",4.2,1567,Amazon Nykaa
+Re'equil,Ceramide & Hyaluronic Acid Cleanser,Cleanser,399,"Ceramide NP, Hyaluronic Acid, Glycerin","pH balanced, Gentle, Hydrating",4.1,1234,Amazon Flipkart
+Mamaearth,Onion Hair Oil,Hair Care,349,"Onion Oil, Biotin, Coconut Oil","Hair fall control, Strengthening",4.0,8923,Amazon Flipkart Nykaa
+Mamaearth,Retinol Face Serum,Skincare,599,"Retinol, Bakuchiol, Vitamin C","Anti-aging, Fine lines, Skin renewal",4.1,6543,Amazon Nykaa
+Mamaearth,Ubtan Face Wash,Cleanser,249,"Turmeric, Saffron, Walnut Beads","Brightening, Tan removal, Natural glow",4.2,12345,Amazon Flipkart
+Mamaearth,Apple Cider Vinegar Shampoo,Hair Care,349,"Apple Cider Vinegar, Coconut Oil","Dandruff control, Scalp health",3.9,7654,Amazon Flipkart
+Minimalist,2% Salicylic Acid Face Wash,Cleanser,299,"Salicylic Acid, Zinc PCA, Tea Tree Oil","Acne control, Pore cleansing, Oil control",4.4,5678,Amazon Nykaa
+Minimalist,10% Vitamin C Serum,Skincare,549,"Vitamin C, Vitamin E, Ferulic Acid","Brightening, Antioxidant, Pigmentation",4.3,4567,Amazon Nykaa
+Minimalist,2% Niacinamide Serum,Skincare,399,"Niacinamide, Zinc PCA, Hyaluronic Acid","Pore minimizing, Oil control, Acne marks",4.5,8901,Amazon Flipkart
+Minimalist,Sunscreen SPF 50,Sunscreen,499,"Diethylamino Hydroxybenzoyl Hexyl Benzoate, UV Filters","Lightweight, No white cast, PA++++",4.3,3456,Amazon Nykaa
+Cetaphil,Gentle Skin Cleanser,Cleanser,675,"Cetyl Alcohol, Propylene Glycol, Sodium Lauryl Sulphate","Sensitive skin, Gentle, pH balanced",4.3,15678,Amazon Flipkart Nykaa
+Cetaphil,DailyAdvance Lotion,Moisturiser,599,"Shea Butter, Jojoba Oil, Vitamin E","24hr hydration, Non-greasy, Sensitive skin",4.2,9876,Amazon Flipkart
+Cetaphil,Sunscreen SPF 50,Sunscreen,799,"Tinosorb S, Uvinul A Plus, Uvinul T 150","Broad spectrum, Lightweight, Dermatologist recommended",4.1,6543,Amazon Nykaa
+Dot & Key,Vitamin C Serum,Skincare,545,"Vitamin C, E, Ferulic Acid, Lemon","Brightening, Dark spots, Glow",4.2,4567,Amazon Nykaa
+Dot & Key,Hyaluronic Serum,Skincare,495,"Hyaluronic Acid, Aloe Vera, Rice Water","Hydrating, Plumping, Lightweight",4.3,3456,Amazon Nykaa
+Plum,Green Tea Clear Face Mask,Cleanser,350,"Green Tea, Kaolin Clay, Glycolic Acid","Deep cleansing, Oil control, Pore minimizing",4.0,2345,Amazon Flipkart
+Plum,10% Niacinamide Serum,Skincare,445,"Niacinamide, Zinc, Willow Bark","Acne marks, Pore care, Sebum control",4.1,1987,Amazon Nykaa
+The Derma Co,2% Salicylic Acid Face Wash,Cleanser,299,"Salicylic Acid, Neem, Tea Tree","Acne, Pimple, Oil control",4.2,11234,Amazon Flipkart Nykaa
+The Derma Co,10% Niacinamide Serum,Skincare,499,"Niacinamide, Zinc, Hyaluronic Acid","Acne marks, Pore tightening",4.1,8765,Amazon Nykaa
+Foxtale,Vitamin C Serum,Skincare,499,"Vitamin C, Vitamin E, Ferulic Acid","Brightening, Glow, Antioxidant",4.3,3456,Amazon Nykaa
+Foxtale,Niacinamide Serum,Skincare,399,"Niacinamide, Zinc, Aloe Vera","Pore care, Oil control",4.2,2345,Amazon Nykaa
+WOW Skin Science,Apple Cider Vinegar Shampoo,Hair Care,399,"Apple Cider Vinegar, Argan Oil, Keratin","Dandruff, Hair fall, Scalp detox",4.0,14567,Amazon Flipkart
+Biotique,Bio Chloris Anti Blemish Cream,Skincare,249,"Chloris, Manjistha, Neem, Turmeric","Anti-blemish, Natural, Ayurvedic",3.8,5678,Amazon Flipkart
+Wow Skin Science,Rice Water Shampoo,Hair Care,349,"Rice Water, Keratin, Soy Protein","Hair growth, Strengthening, Shine",4.1,9876,Amazon Flipkart Nykaa

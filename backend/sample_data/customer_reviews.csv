@@ -1,0 +1,31 @@
+brand,product_name,review_text,sentiment,rating,date,platform
+Re'equil,Oil-Free Moisturiser,"Amazing moisturiser! My skin feels so light and non-greasy. Perfect for oily skin.",positive,5,2025-12-15,Amazon
+Re'equil,Oil-Free Moisturiser,"Good product but a bit pricey for the quantity. Works well for acne-prone skin.",neutral,4,2025-11-20,Nykaa
+Re'equil,Ultra Matte Sunscreen,"No white cast which is amazing! Keeps face matte for 4-5 hours.",positive,5,2026-01-10,Amazon
+Re'equil,Ultra Matte Sunscreen,"Sunscreen is good but tends to pill under makeup. Needs better formulation.",neutral,3,2026-02-05,Flipkart
+Re'equil,HA+ Serum,"This serum changed my skin! So much hydration and plumpness visible in 2 weeks.",positive,5,2025-12-28,Nykaa
+Re'equil,Glycolic Acid Toner,"Gentle but effective. Noticed brighter skin after 1 week of use.",positive,4,2026-01-15,Amazon
+Re'equil,Glycolic Acid Toner,"Stings a bit on sensitive areas. Wish they had a lower concentration option.",neutral,3,2026-03-01,Amazon
+Mamaearth,Onion Hair Oil,"Used for 3 months and saw reduced hair fall. Smell is strong though.",positive,4,2025-10-20,Amazon
+Mamaearth,Onion Hair Oil,"Didn't see much difference. Oil is too sticky and messy to use.",negative,2,2025-11-05,Flipkart
+Mamaearth,Retinol Face Serum,"Good for beginners in retinol. Mild but effective. No irritation.",positive,4,2026-01-20,Nykaa
+Mamaearth,Ubtan Face Wash,"Classic face wash. Love the natural ingredients. Makes skin glow.",positive,4,2025-09-15,Amazon
+Mamaearth,Ubtan Face Wash,"Nothing special. Ordinary face wash with fragrance.",neutral,3,2025-12-01,Flipkart
+Minimalist,2% Salicylic Acid Face Wash,"This cleared my acne in 2 weeks! Best face wash for oily acne-prone skin.",positive,5,2026-01-05,Amazon
+Minimalist,2% Salicylic Acid Face Wash,"Works well but dries out skin if used twice daily. Once is enough.",neutral,4,2026-02-14,Nykaa
+Minimalist,10% Vitamin C Serum,"Best vitamin C in this price range. Visible brightening in 3 weeks.",positive,5,2025-11-10,Amazon
+Minimalist,10% Vitamin C Serum,"Stings on application. Packaging could be better (oxidizes quickly).",neutral,3,2026-01-25,Amazon
+Minimalist,2% Niacinamide Serum,"My pores are visibly smaller! Great product for oily skin.",positive,5,2026-02-20,Flipkart
+Cetaphil,Gentle Skin Cleanser,"Dermatologist recommended and lives up to it. Gentle on rosacea skin.",positive,5,2025-10-30,Amazon
+Cetaphil,Gentle Skin Cleanser,"Too gentle for my liking. Doesn't feel like it cleans properly.",negative,2,2025-12-12,Amazon
+Cetaphil,DailyAdvance Lotion,"Thick moisturiser but absorbs well. Great for winter dry skin.",positive,4,2026-01-18,Nykaa
+Dot & Key,Vitamin C Serum,"Nice packaging and good product. Skin looks brighter after 2 weeks.",positive,4,2026-02-10,Amazon
+Dot & Key,Hyaluronic Serum,"Good hydration but nothing exceptional. Similar products available cheaper.",neutral,3,2025-12-20,Nykaa
+Plum,Green Tea Clear Face Mask,"Love this mask! Deep cleanses without over-drying. Green tea scent is lovely.",positive,4,2026-01-08,Amazon
+Plum,10% Niacinamide Serum,"Good for acne marks but slow results. Need patience with this one.",neutral,3,2026-03-05,Amazon
+The Derma Co,2% Salicylic Acid Face Wash,"Budget friendly and effective! Cleared my forehead acne.",positive,4,2025-11-25,Amazon
+The Derma Co,10% Niacinamide Serum,"Works great for acne marks. 3 months and marks are fading.",positive,4,2026-02-01,Flipkart
+WOW Skin Science,Apple Cider Vinegar Shampoo,"Good for dandruff control. Hair feels cleaner and lighter.",positive,4,2025-10-15,Amazon
+WOW Skin Science,Rice Water Shampoo,"Makes hair soft and shiny. Pleasant smell too.",positive,4,2026-01-12,Flipkart
+Re'equil,Oil-Free Moisturiser,"Worst moisturiser ever. Broke me out terribly. Full of silicones.",negative,1,2026-03-10,Amazon
+Minimalist,Sunscreen SPF 50,"Lightweight and no white cast but leaves a slight oily feeling.",neutral,3,2026-02-28,Amazon
